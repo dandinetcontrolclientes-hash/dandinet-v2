@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Política de seguridad: solo se ejecuta el código de la propia app y solo se conecta con el servidor (Supabase).
+         Mapas: OpenStreetMap (calles), Esri World Imagery (satélite) y OpenTopoMap (terreno).
+         'wasm-unsafe-eval' lo usa el lector de fotos de vouchers, que trabaja dentro del equipo.
+         Si agrega un servicio externo nuevo, hay que añadir su dirección aquí o el navegador lo bloqueará. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://server.arcgisonline.com https://*.tile.opentopomap.org https://nbsoxszgdwiosyqwxmix.supabase.co; connect-src 'self' https://nbsoxszgdwiosyqwxmix.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0c2447" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#081a33" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Cobranza y control de clientes D@NDINET" />
+    <title>D@NDINET Cobranza</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/favicon-32.png" sizes="32x32" />
+    <link rel="icon" href="./icons/icono-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png" />
+    <script src="./js/tema.js"></script>
+    <script type="module" crossorigin src="./assets/index-D2K-1D0p.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C6HDot-3.css">
+  </head>
+  <body>
+    <!-- Presentación al abrir: se dibuja antes que la app; el modo se elige en Perfil -->
+    <script src="./js/intro.js"></script>
+    <div id="raiz"></div>
+  </body>
+</html>
